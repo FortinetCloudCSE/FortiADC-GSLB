@@ -113,8 +113,8 @@ To reach the FortiADC's use the **External IP**.
 |-----------------|----------------|----------------|
 | FAD-East        | ```admin```    | ```fortinet``` |
 | FAD-West        | ```admin```    | ```fortinet``` |
-| Client_Inside   | ```fortinet``` | ```fortinet``` |
-| Client_Outside  | ```fortinet``` | ```fortinet``` |
+| Client-Inside   | ```fortinet``` | ```fortinet``` |
+| Client-Outside  | ```fortinet``` | ```fortinet``` |
 
 ### Set screen resolution on Lubuntu
 
