@@ -58,21 +58,21 @@ graph TD
     %% Inside Connections (West Side)
     Client_Inside --- |"port3 10.1.1.16"| Internal_Net
     NS2b --- |"port2 10.1.1.17"| Internal_Net
-    Internal_Net --- |"port2 10.1.1.12"| FGT_West
+    Internal_Net --- |"port2 10.1.1.254"| FGT_West
 
     %% Outside Connections (East Side)
     Client_Outside --- |"port2 100.64.12.16"| External_Net
     NS1b --- |"port2 100.64.12.17"| External_Net
-    External_Net --- |"port2 100.64.12.11"| FGT_East
+    External_Net --- |"port2 100.64.12.254"| FGT_East
 
     %% Core Mesh Interconnections (Firewalls down to Transit & FADs)
-    FGT_West --- |"port3 10.1.2.12"| Internal_East_Net
-    FGT_West ---- |"port4 10.1.3.12"| Internal_West_Net
+    FGT_West --- |"port3 10.1.2.254"| Internal_East_Net
+    FGT_West ---- |"port4 10.1.3.254"| Internal_West_Net
     Internal_East_Net --- |"port3 10.1.2.9"| FAD_East
     Internal_West_Net --- |"port3 10.1.3.10"| FAD_West
 
-    FGT_East ---- |"port3 100.64.11.11"| External_East_Net
-    FGT_East --- |"port4 100.64.10.11"| External_West_Net
+    FGT_East ---- |"port3 100.64.11.254"| External_East_Net
+    FGT_East --- |"port4 100.64.10.254"| External_West_Net
     External_East_Net --- |"port5 100.64.11.9"| FAD_East
     External_West_Net --- |"port5 100.64.10.10"| FAD_West
 
