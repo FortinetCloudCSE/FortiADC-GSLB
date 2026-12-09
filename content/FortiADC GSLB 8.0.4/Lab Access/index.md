@@ -18,12 +18,12 @@ graph TD
     classDef westObj fill:#f5f3ff,stroke:#8b5cf6,stroke-width:2px,color:#4c1d95
 
     %% --- Top Section (Inside & Outside Clients / Firewalls) ---
-    Client_Inside((Client_Inside)):::westObj
+    Client_Inside((Client-Inside)):::westObj
     NS2b((NS2b)):::westObj
     Internal_Net([Internal]):::westObj
     FGT_West[[FGT-West]]:::westObj
 
-    Client_Outside((Client_Outside)):::eastObj
+    Client_Outside((Client-Outside)):::eastObj
     NS1b((NS1b)):::eastObj
     External_Net([External]):::eastObj
     FGT_East[[FGT-East]]:::eastObj
