@@ -1,10 +1,8 @@
 ---
-title: "Fortinet TECWorkshop Template - MVP2"
-linkTitle: "TECWorkshop Template"
+title: "FortiADC Global Server Load Balancing"
+linkTitle: "FortiADC Global Server Load Balancing"
 weight: 1
 archetype: "home"
-description: "Hugo for Fortinet TEC Workshops"
+description:
 ---
 
-
-### {{% badge style="info" color="red" icon="fa-fw fas fa-exclamation-triangle" title=" " %}}Change{{% /badge %}} 
