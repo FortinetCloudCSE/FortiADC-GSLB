@@ -203,7 +203,7 @@ graph LR
 >
 >{{< figure src="fad-west-llb5.png" >}}
 >
->16. Configure the **Name** ```Link Group1```
+>16. Configure the **Name** ```Link-Group1```
 >17. Click **Save**
 >18. Click **Create New**
 >
