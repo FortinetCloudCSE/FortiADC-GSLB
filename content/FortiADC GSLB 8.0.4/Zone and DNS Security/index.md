@@ -35,6 +35,16 @@ The Zone and DNS Security module provides the essential tools for managing DNS a
 >5. Click on the **Global DNS Policy** Tab
 >
 >{{< figure src="fad-east-global-dns-policy.png" >}}
+> 
+>6. Go to **Global Load Balance > Global DNS Setting**
+>
+>7. Enable the **Global DNS Setting** and the **Traffic Log**
+>
+>{{< figure src="fad-east-gslb-settings.png" >}}
+>
+>8. Go to **FortiView > Logical Topology > Global Load Balance**
+>
+>{{< figure src="fad-east-logical-topo-gslb.png" >}}
 
 > [!details]- ### Configure FAD-West
 >
@@ -62,4 +72,14 @@ The Zone and DNS Security module provides the essential tools for managing DNS a
 >4. Go to **Global Load Balance > Zone and DNS Security**
 >5. Click on the **Global DNS Policy** Tab
 >
->{{< figure src="fad-east-global-dns-policy.png" >}}
+>{{< figure src="fad-west-global-dns-policy.png" >}}
+>
+>6. Go to **Global Load Balance > Global DNS Setting**
+>
+>7. Enable the **Global DNS Setting** and the **Traffic Log**
+>
+>{{< figure src="fad-west-gslb-settings.png" >}}
+> 
+>8. Go to **FortiView > Logical Topology > Global Load Balance**
+>
+>{{< figure src="fad-west-logical-topo-gslb.png" >}}
