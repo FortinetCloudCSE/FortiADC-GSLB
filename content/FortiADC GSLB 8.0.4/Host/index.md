@@ -65,7 +65,7 @@ After you have created a host configuration object, it can be used to form the z
 > 
 >**Password:** ```fortinet```
 > 
->1. Go to **Global Load Balance > GLB Configuration**
+>1. Go to **Global Load Balance > GLB Configuration > Host**
 >2. Click **Create New**
 >
 >{{< figure src="fad-east-host1.png" >}}
@@ -120,7 +120,7 @@ After you have created a host configuration object, it can be used to form the z
 > 
 >**Password:** ```fortinet```
 >
->1. Go to **Global Load Balance > GLB Configuration**
+>1. Go to **Global Load Balance > GLB Configuration > Host**
 >2. Click **Create New**
 >
 >{{< figure src="fad-west-host1.png" >}}

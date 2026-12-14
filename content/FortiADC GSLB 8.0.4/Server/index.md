@@ -188,6 +188,10 @@ After you have created a server configuration object, you can specify it in the 
 >14. Click **Save** again
 >
 >15. Repeat the process and add the **FAD-West** Server
+>
+>```FAD-West```
+> 
+>```192.168.0.5```
 > 
 >{{< figure src="fad-east-server.png" >}}
 
@@ -236,6 +240,10 @@ After you have created a server configuration object, you can specify it in the 
 >14. Click **Save** again
 >
 >15. Repeat the process and add the **FAD-East** Server
+>
+>```FAD-East``` 
+>
+>```192.168.0.4```
 >
 >{{< figure src="fad-west-server.png" >}}
 
